@@ -1,0 +1,6 @@
+# Compiled binaries
+/otcs-import
+/otcs-import.exe
+
+# Generated control files
+controlfile_*.xml
