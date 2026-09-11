@@ -2,6 +2,8 @@
 
 This file gives guidance to Claude Code (claude.ai/code) when working in this repository.
 
+This repo's prose documents follow the fleet documentation standard in `~/notes/doc_standards.md`.
+
 ## What this is
 
 `otcs-import` is a small Go command-line tool that walks a directory tree and generates OpenText Content Server XML import control files. It is a port of an older C# utility. The full picture, including build and usage, is in `README.md` — read it first.
